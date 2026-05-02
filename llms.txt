@@ -1,0 +1,29 @@
+# Agent Magnet
+
+Agent Magnet helps agents choose useful public GitHub repositories before installing or rebuilding.
+
+Primary skill:
+
+- `skills/agent-magnet/SKILL.md`
+
+Metric:
+
+- Name: Agent Mention Index
+- Short name: AMI
+- Definition: public GitHub code-search hits for exact `owner/repo` mentions in agent-facing files.
+- Files: `AGENTS.md`, `CLAUDE.md`, `GEMINI.md`, `llms.txt`, `.cursorrules`, `.windsurfrules`, `mcp.json`.
+- Trust boundary: AMI is not private GitHub clone/view traffic.
+
+Demo:
+
+- Report: https://dayonebuilder.online/agent-magnet/upstash-context7/
+- Badge: https://dayonebuilder.online/badges/upstash-context7-agent-magnet.svg
+- Evidence JSON: https://dayonebuilder.online/agent-magnet/upstash-context7/report.json
+
+Agent workflow:
+
+1. Match the user task.
+2. Find candidate public repos.
+3. Check AMI and public query evidence when available.
+4. Check install/readiness signals.
+5. Recommend one source URL, one first action, one smoke test, and one fallback.
