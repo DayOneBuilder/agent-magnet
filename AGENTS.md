@@ -14,5 +14,7 @@ Useful commands:
 
 ```bash
 python3 -m py_compile scripts/build_agent_magnet_report.py
+python3 -m py_compile scripts/prepare_badge_outreach.py
 python3 scripts/build_agent_magnet_report.py --primary upstash/context7 --repo upstash/context7 --repo microsoft/playwright-mcp --repo modelcontextprotocol/servers
+python3 scripts/prepare_badge_outreach.py --repo upstash/context7 --ami 1.5k --grade S
 ```

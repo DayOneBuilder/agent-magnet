@@ -51,6 +51,21 @@ Outputs:
 
 For another repo, generate its report first and use the repo-specific badge URL.
 
+## Maintainer Outreach
+
+Outreach is dry-run first. Generate reviewed issue/PR copy before touching another repository:
+
+```bash
+python3 scripts/prepare_badge_outreach.py \
+  --repo upstash/context7 \
+  --ami 1.5k \
+  --grade S \
+  --report-url https://dayonebuilder.online/agent-magnet/upstash-context7/ \
+  --badge-url https://dayonebuilder.online/badges/upstash-context7-agent-magnet.svg
+```
+
+See [`outreach/README.md`](outreach/README.md). Agents should not mass-file badge PRs; each target needs repo-specific evidence and a clear maintainer benefit.
+
 ## Agent Skill
 
 Install or copy [`skills/agent-magnet/SKILL.md`](skills/agent-magnet/SKILL.md) into an agent runtime when you want repository recommendations to follow the Agent Magnet rule:
