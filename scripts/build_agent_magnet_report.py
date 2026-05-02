@@ -392,6 +392,13 @@ def render_html(report: dict[str, Any], leaderboard: list[dict[str, Any]]) -> st
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Agent Magnet report for {esc(report['repo'])}</title>
     <meta name="description" content="Agent Mention Index and Agent Runway report for {esc(report['repo'])} from public GitHub signals." />
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-KQMLYS3VVE"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {{ dataLayer.push(arguments); }}
+      gtag("js", new Date());
+      gtag("config", "G-KQMLYS3VVE");
+    </script>
     <style>
       :root {{ color-scheme: dark; --bg:#08090a; --surface:#0d1014; --line:rgba(255,255,255,.12); --ink:#f8fafc; --text:#cbd5df; --muted:#87909d; --green:#34d399; --blue:#7dd3fc; }}
       * {{ box-sizing:border-box; }}
